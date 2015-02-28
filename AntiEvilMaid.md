@@ -1,6 +1,7 @@
 ---
+layout: wiki
 title: AntiEvilMaid
-permalink: /wiki/AntiEvilMaid
+permalink: /wiki/AntiEvilMaid/
 ---
 
 Installing and Using Anti Evil Maid (AEM) with Qubes OS
